@@ -14,11 +14,15 @@ Every file repeats the worked examples of one lecture, so you can check the numb
 | 6 | Prompting a Chatbot Well | `module_2/lecture_6_prompt_and_check.py` |
 | 7 | First Python Model | `module_2/lecture_7_first_model.py` |
 | 8 | Catching Hallucinations and Bias | `module_2/lecture_8_check_claims.py` |
+| 9 | Scopes One, Two and Three | `module_3/lecture_9_scopes.py` |
+| 10 | Activity Data and Factors | `module_3/lecture_10_activity_factor.py` |
+| 11 | Extracting Numbers from Bills | `module_3/lecture_11_check_bills.py` |
+| 12 | Spotting Odd Meter Values | `module_3/lecture_12_odd_values.py` |
 
-Python 3 is enough for lectures 1, 2, 4, 6 and 8. Lectures 3, 5 and 7 also need NumPy: `pip install numpy`.
+Lectures 3, 5, 7 and 12 need NumPy, the others only Python 3: `pip install numpy`.
 
 ## Data
 `module_1/data/gistemp.csv` holds the annual global means of NASA GISTEMP v4 (base period 1951-1980), taken from
 https://github.com/datasets/global-temp. Original source: https://data.giss.nasa.gov/gistemp/
 
-Farm, house, village, factory and office figures are invented teaching examples.
+Farm, house, village, factory, office and bakery figures are invented teaching examples.
